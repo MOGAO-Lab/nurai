@@ -51,4 +51,12 @@ profile_groups:
         image: profiles/ali-younes.jpg
         image_circular: false
         content: about_ali-younes.md
+
+      - name: Sri Rakumari Mendu
+        role: Graduate Student Researcher
+        program: Health Informatics and Bioinformatics
+        affiliation: College of Computing, GVSU
+        image: profiles/sri-rakumari-mendu.jpg
+        image_circular: false
+        content: about_sri-rakumari-mendu.md
 ---
