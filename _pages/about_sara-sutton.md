@@ -1,0 +1,1 @@
+Sara Sutton is an Assistant Professor in the Department of Information Sciences and Technologies at Grand Valley State University. Her research interests include cybersecurity, artificial intelligence, data analytics, cyber-physical systems, and the Internet of Things.

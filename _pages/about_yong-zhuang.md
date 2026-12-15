@@ -1,0 +1,1 @@
+Dr. Zhuang is an Assistant Professor in the College of Computing at Grand Valley State University. His research focuses on machine learning, data mining, predictive modeling, and explainable artificial intelligence. He leads the computational research direction, developing AI methods for healthcare data analysis, clinical outcome prediction, and decision support.

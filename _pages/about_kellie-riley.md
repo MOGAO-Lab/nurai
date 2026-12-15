@@ -1,0 +1,1 @@
+Kellie Riley is the Director of Undergraduate Nursing Simulation in the Kirkhof College of Nursing at Grand Valley State University. She brings expertise in nursing practice, clinical simulation, and nursing education to NURAI, contributing clinical perspectives to interdisciplinary research on artificial intelligence for nursing science and practice.
